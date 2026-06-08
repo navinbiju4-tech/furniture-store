@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFurniture</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- font awesome link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- fonts link-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav bar -->
+    <nav class="navbar">
+        <a class="brand" href="">
+            <i class="fa-solid fa-couch"></i>
+            <span class="brandname">IFurniture</span>
+        </a>
+        <!-- checkbox -->
+        <input type="checkbox" id="check">
+        <!-- label include 2 icons -->
+        <label for="check" class="icons">
+            <!-- menu icon -->
+            <i id="menuicon" class="fa-solid fa-bars"></i>
+            <!-- close icon -->
+            <i id="cancelicon" class="fa-solid fa-xmark"></i>
+        </label>
+        <!-- links -->
+        <ul class="navlinks">
+            <li class="links"><a href="#home" class="link">Home</a></li>
+            <li class="links"><a href="#products" class="link">Products</a></li>
+            <li class="links"><a href="#about" class="link">About</a></li>
+            <li class="links"><a href="#contact" class="link">Contacts</a></li>
+        </ul>
+
+
+    </nav>
+    <!-- hero section -->
+    <section id="home" class="hero">
+        <!-- text content -->
+        <div class="herotext">
+            <h1 id="herotitle"> Modern Furniture For Your Home</h1>
+            <p id="heropara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi quos architecto vitae hic
+                incidunt! Eaque
+                repudiandae quia similique sapiente vitae sequi ea voluptates eum! Eius soluta voluptatibus id
+                distinctio voluptatem.</p>
+            <button class="herobutton">Shop Now</button>
+        </div>
+        <!-- image content -->
+        <div class="heroimage">
+            <img id="furnitureimage" src="./image/Modern Velvet Sofa.png" alt="no image">
+        </div>
+    </section>
+    <!-- products section -->
+    <section id="products" class="products">
+        <!-- heading -->
+        <h2 class="producthead"> Our products</h2>
+        <!-- product container -->
+        <div class="productcontainer">
+            <!-- card 1-->
+            <div class="card">
+                <!-- image -->
+                <img class="carding" src="./image/Rustic Garden Chair.png" alt="no image">
+                <!-- product name -->
+                <h3 class="productname">Wooden chair</h3>
+                <!-- price -->
+                <p class="price">$120</p>
+                <!-- button -->
+                <button class="herobutton">Buy Now</button>
+            </div>
+            <!-- card 2 -->
+            <div class="card">
+                <!-- image -->
+                <img class="carding" src="./image/Rustic Wooden Sofa with Tribal Pillows.png" alt="no image">
+                <!-- product name -->
+                <h3 class="productname">Luxuary sofa</h3>
+                <!-- price -->
+                <p class="price">$420</p>
+                <!-- button -->
+                <button class="herobutton">Buy Now</button>
+            </div>
+            <!-- card 3 -->
+            <div class="card">
+                <!-- image -->
+                <img class="carding" src="./image/Rustic Wooden Table with Ceramic Bowls.png" alt="no image">
+                <!-- product name -->
+                <h3 class="productname">Dining Table</h3>
+                <!-- price -->
+                <p class="price">$520</p>
+                <!-- button -->
+                <button class="herobutton">Buy Now</button>
+            </div>
+
+
+
+
+        </div>
+
+
+    </section>
+    <!-- banner -->
+    <section id="about" class="banner">
+        <!-- heading -->
+        <h2 class="abouthead">About us</h2>
+        <p class="aboutpara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, iste quod eaque ipsam
+            quo, corrupti modi libero harum voluptas ab autem eligendi reiciendis fugit vero accusamus enim. Ut,
+            molestias ratione
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sapiente aperiam quae optio totam odit nostrum
+            ratione debitis similique, perferendis, eos ducimus quisquam quas harum cupiditate, sit expedita iste quod
+            quia.</p>
+        <button class="herobutton aboutbutton">Let's Talk</button>
+    </section>
+
+    <!-- footer -->
+    <section class="contact">
+        <!-- contact text -->
+        <div class="contacttext">
+            <h3 class="contacthead">Contact Us</h3>
+            <h4 class="contactph">+100-907890</h4>
+            <p class="contactmail">info@gmail.com</p>
+            <!-- icons -->
+            <div class="socialicon">
+                <a class="smlink" href="https://www.facebook.com/" target="_blank"><i
+                        class="fa-brands fa-facebook"></i></a>
+                <a class="smlink" href="" target="_blank"><i
+                        class="fa-brands fa-twitter"></i></a>
+                <a class="smlink" href="" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <!-- subscribe -->
+        <div class="subscribe">
+            <h3>Join Our Mail List</h3>
+            <div class="box">
+                <input type="text" placeholder="Email" class="subinput">
+                <button class="subbutton">subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <p> &copy;may 2026 Design by Luminar Technolab,all Rights are Reserved</p>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
